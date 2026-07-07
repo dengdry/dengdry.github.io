@@ -1107,6 +1107,63 @@ blockquote {
 
 }
 
+@media (max-width: 760px) {
+.achievement-section .content-shell {
+    padding-inline: 1rem;
+  }
+
+.achievement-section .achievement-heading {
+    margin-bottom: 1.6rem;
+  }
+
+.achievement-section .achievement-heading h2 {
+    font-size: 2.72rem;
+    line-height: 1.03;
+  }
+
+.evidence-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1rem;
+  }
+
+.evidence-grid > .achievement-card {
+    grid-column: 1 / -1;
+    width: 100%;
+    min-height: auto;
+  }
+
+.evidence-grid .wide-card {
+    grid-column: 1 / -1;
+  }
+
+.evidence-grid .achievement-card {
+    padding: 1.15rem;
+  }
+
+.evidence-grid .achievement-card.image-card {
+    grid-template-rows: auto 1fr;
+    padding: 0;
+  }
+
+.evidence-grid .achievement-card.image-card img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+    object-fit: cover;
+  }
+
+.evidence-grid .achievement-card.image-card div {
+    padding: 0 1.15rem 1.15rem;
+  }
+
+.evidence-grid .highlight-card strong {
+    font-size: 4.2rem;
+  }
+
+.evidence-grid .model-index.light {
+    padding-top: 0.2rem;
+  }
+}
+
 /* Quick facts strip under the hero buttons */
 .quick-facts {
   list-style: none;
